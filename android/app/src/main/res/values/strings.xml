@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">SafeHer uses accessibility service to detect hardware triggers (Power double/triple tap, Volume 3x press) to activate SOS calls, SMS blasts, alarms, or fake calls even when the screen is locked.</string>
+</resources>
